@@ -1,0 +1,20 @@
+{
+  "name": "news_aggregator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.13.5",
+    "dotenv": "^17.3.1",
+    "node-html-parser": "^7.0.2",
+    "openai": "^6.25.0",
+    "rss-parser": "^3.13.0"
+  }
+}

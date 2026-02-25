@@ -1,0 +1,826 @@
+[
+  {
+    "title": "Breaking the Host Memory Bottleneck: How Peer Direct Transformed Gaudi’s Cloud Performance",
+    "link": "https://towardsdatascience.com/breaking-the-host-memory-bottleneck/",
+    "pubDate": "Wed, 25 Feb 2026 18:43:18 +0000",
+    "source": "TowardsDataScience",
+    "domain": "AI/DataScience",
+    "score": 5
+  },
+  {
+    "title": "Sources: Thrive invested $1B in OpenAI in 2025 at a $285B valuation in a transaction akin to a call option; OpenAI was separately raising at a $830B valuation (Yuliya Chernova/Wall Street Journal)",
+    "link": "http://www.techmeme.com/260225/p38#a260225p38",
+    "pubDate": "Wed, 25 Feb 2026 13:40:01 -0500",
+    "source": "TechMeme",
+    "domain": "Tech Aggregator",
+    "score": 5
+  },
+  {
+    "title": "Perplexity launches Perplexity Computer, \"a general-purpose digital worker\" that can route work across 19 AI models, available initially for Max subscribers (Jason Hiner/The Deep View)",
+    "link": "http://www.techmeme.com/260225/p37#a260225p37",
+    "pubDate": "Wed, 25 Feb 2026 13:35:01 -0500",
+    "source": "TechMeme",
+    "domain": "Tech Aggregator",
+    "score": 5
+  },
+  {
+    "title": "Anthropic weakens its safety pledge in the wake of the Pentagon's pressure campaign",
+    "link": "https://www.engadget.com/ai/anthropic-weakens-its-safety-pledge-in-the-wake-of-the-pentagons-pressure-campaign-183436413.html?src=rss",
+    "pubDate": "Wed, 25 Feb 2026 18:34:36 +0000",
+    "source": "Engadget",
+    "domain": "Consumer Tech",
+    "score": 5
+  },
+  {
+    "title": "Waymo to begin testing in Chicago and Charlotte",
+    "link": "https://techcrunch.com/2026/02/25/waymo-to-begin-testing-in-chicago-and-charlotte/",
+    "pubDate": "Wed, 25 Feb 2026 18:33:52 +0000",
+    "source": "TechCrunch",
+    "domain": "Tech/Startup",
+    "score": 5
+  },
+  {
+    "title": "Get the new Samsung Galaxy S26 Plus for free at Verizon - here's how",
+    "link": "https://www.zdnet.com/article/verizon-samsung-galaxy-s26-plus-preorder-deal/",
+    "pubDate": "Wed, 25 Feb 2026 18:33:01 GMT",
+    "source": "ZDNet",
+    "domain": "Enterprise IT",
+    "score": 5
+  },
+  {
+    "title": "Google launches task automation for Gemini on Pixel 10 and Samsung Galaxy S26, enabling it to autonomously navigate apps like Uber and DoorDash (Allison Johnson/The Verge)",
+    "link": "http://www.techmeme.com/260225/p36#a260225p36",
+    "pubDate": "Wed, 25 Feb 2026 13:30:38 -0500",
+    "source": "TechMeme",
+    "domain": "Tech Aggregator",
+    "score": 5
+  },
+  {
+    "title": "Hands-on with Galaxy S26 Ultra's Privacy Display: very impressive with a dual-pixel system that allows users to toggle viewing angles to prevent side-peeking (Allison Johnson/The Verge)",
+    "link": "http://www.techmeme.com/260225/p35#a260225p35",
+    "pubDate": "Wed, 25 Feb 2026 13:27:17 -0500",
+    "source": "TechMeme",
+    "domain": "Tech Aggregator",
+    "score": 5
+  },
+  {
+    "title": "March's PS Plus Monthly Games include Monster Hunter Rise and Slime Rancher 2",
+    "link": "https://www.engadget.com/gaming/playstation/marchs-ps-plus-monthly-games-include-monster-hunter-rise-and-slime-rancher-2-182644562.html?src=rss",
+    "pubDate": "Wed, 25 Feb 2026 18:26:44 +0000",
+    "source": "Engadget",
+    "domain": "Consumer Tech",
+    "score": 5
+  },
+  {
+    "title": "Source: Amazon, Google, Meta, Microsoft, xAI, Oracle, and OpenAI will sign White House's initiative to build their own electricity supply for AI data centers (Emma Colton/Fox News)",
+    "link": "http://www.techmeme.com/260225/p34#a260225p34",
+    "pubDate": "Wed, 25 Feb 2026 13:25:00 -0500",
+    "source": "TechMeme",
+    "domain": "Tech Aggregator",
+    "score": 5
+  },
+  {
+    "title": "Samsung Unpacked 2026 live blog: Updates on Galaxy S26 Ultra, preorder deals, and release dates",
+    "link": "https://www.zdnet.com/article/samsung-unpacked-02-25-2026-live-blog/",
+    "pubDate": "Wed, 25 Feb 2026 18:21:00 GMT",
+    "source": "ZDNet",
+    "domain": "Enterprise IT",
+    "score": 5
+  },
+  {
+    "title": "Kalshi says it fined a MrBeast editor and a politician for insider trading",
+    "link": "https://www.theverge.com/policy/884570/kalshi-insider-trading-mrbeast-fines",
+    "pubDate": "2026-02-25T18:20:36.000Z",
+    "source": "TheVerge",
+    "domain": "Tech/Gadgets",
+    "score": 5
+  },
+  {
+    "title": "Samsung announces the Galaxy S26 and S26 Plus, featuring a Snapdragon 8 Elite Gen 5 for Galaxy chipset, starting at $899 and $1099, respectively, a $100 hike (Patrick Holland/CNET)",
+    "link": "http://www.techmeme.com/260225/p33#a260225p33",
+    "pubDate": "Wed, 25 Feb 2026 13:19:28 -0500",
+    "source": "TechMeme",
+    "domain": "Tech Aggregator",
+    "score": 5
+  },
+  {
+    "title": "Samsung unveils the $1,299+ Galaxy S26 Ultra with a Privacy Display feature that limits the screen legibility, an all-new agentic AI, improved night mode, more (Prakhar Khanna/ZDNET)",
+    "link": "http://www.techmeme.com/260225/p32#a260225p32",
+    "pubDate": "Wed, 25 Feb 2026 13:17:27 -0500",
+    "source": "TechMeme",
+    "domain": "Tech Aggregator",
+    "score": 5
+  },
+  {
+    "title": "Samsung Galaxy S26 vs. Galaxy S25: What’s changed and which one should you buy?",
+    "link": "https://www.engadget.com/mobile/smartphones/samsung-galaxy-s26-vs-galaxy-s25-whats-changed-and-which-one-should-you-buy-181515367.html?src=rss",
+    "pubDate": "Wed, 25 Feb 2026 18:15:15 +0000",
+    "source": "Engadget",
+    "domain": "Consumer Tech",
+    "score": 5
+  },
+  {
+    "title": "Samsung launches the $179 Galaxy Buds 4 and $249 Buds 4 Pro, keeping the AirPods-esque design, with better battery life and noise canceling, available March 11 (John Higgins/The Verge)",
+    "link": "http://www.techmeme.com/260225/p31#a260225p31",
+    "pubDate": "Wed, 25 Feb 2026 13:13:20 -0500",
+    "source": "TechMeme",
+    "domain": "Tech Aggregator",
+    "score": 5
+  },
+  {
+    "title": "Preorder the Samsung Galaxy S26 now - here's how (and where to find deals)",
+    "link": "https://www.zdnet.com/article/how-to-preorder-the-samsung-galaxy-s26-series-and-the-new-galaxy-buds-4-pro/",
+    "pubDate": "Wed, 25 Feb 2026 18:13:00 GMT",
+    "source": "ZDNet",
+    "domain": "Enterprise IT",
+    "score": 5
+  },
+  {
+    "title": "Samsung Galaxy S26 vs. S26+ vs. S26 Ultra: Comparing the three new phones",
+    "link": "https://www.engadget.com/mobile/smartphones/samsung-galaxy-s26-vs-s26-vs-s26-ultra-comparing-the-three-new-phones-181047172.html?src=rss",
+    "pubDate": "Wed, 25 Feb 2026 18:10:47 +0000",
+    "source": "Engadget",
+    "domain": "Consumer Tech",
+    "score": 5
+  },
+  {
+    "title": "How to watch Samsung Unpacked 2026 right now - and what to expect",
+    "link": "https://www.zdnet.com/article/how-to-watch-samsung-unpacked-2026/",
+    "pubDate": "Wed, 25 Feb 2026 18:08:00 GMT",
+    "source": "ZDNet",
+    "domain": "Enterprise IT",
+    "score": 5
+  },
+  {
+    "title": "How to pre-order the Samsung Galaxy S26 phones and Galaxy Buds 4",
+    "link": "https://www.engadget.com/mobile/smartphones/how-to-pre-order-the-samsung-galaxy-s26-phones-and-galaxy-buds-4-180500976.html?src=rss",
+    "pubDate": "Wed, 25 Feb 2026 18:05:00 +0000",
+    "source": "Engadget",
+    "domain": "Consumer Tech",
+    "score": 5
+  },
+  {
+    "title": "A live blog of Samsung Galaxy Unpacked February 2026, where the company is announcing the Galaxy S26 series (The Verge)",
+    "link": "http://www.techmeme.com/260225/p30#a260225p30",
+    "pubDate": "Wed, 25 Feb 2026 13:01:15 -0500",
+    "source": "TechMeme",
+    "domain": "Tech Aggregator",
+    "score": 5
+  },
+  {
+    "title": "Samsung's new Galaxy Buds 4 are boring - but what's next might creep you out",
+    "link": "https://www.zdnet.com/article/earbuds-with-cameras-unpacked-2026/",
+    "pubDate": "Wed, 25 Feb 2026 18:01:07 GMT",
+    "source": "ZDNet",
+    "domain": "Enterprise IT",
+    "score": 5
+  },
+  {
+    "title": "The best Samsung Galaxy S26 cases of 2026: Expert recommended",
+    "link": "https://www.zdnet.com/article/best-samsung-galaxy-s26-cases/",
+    "pubDate": "Wed, 25 Feb 2026 18:01:06 GMT",
+    "source": "ZDNet",
+    "domain": "Enterprise IT",
+    "score": 5
+  },
+  {
+    "title": "Samsung Galaxy S26 Ultra vs. Google Pixel 10 Pro XL: I compared both Androids, and this model wins",
+    "link": "https://www.zdnet.com/article/samsung-galaxy-s26-ultra-vs-google-pixel-10-pro-xl/",
+    "pubDate": "Wed, 25 Feb 2026 18:01:04 GMT",
+    "source": "ZDNet",
+    "domain": "Enterprise IT",
+    "score": 5
+  },
+  {
+    "title": "5 phones you should buy instead of the Samsung Galaxy S26 Ultra",
+    "link": "https://www.zdnet.com/article/5-phones-you-should-buy-instead-galaxy-s26-ultra/",
+    "pubDate": "Wed, 25 Feb 2026 18:01:02 GMT",
+    "source": "ZDNet",
+    "domain": "Enterprise IT",
+    "score": 5
+  },
+  {
+    "title": "I tried the Samsung Galaxy S26 Ultra and need the Privacy Display feature on my iPhone ASAP",
+    "link": "https://www.zdnet.com/article/samsung-galaxy-s26-ultra-hands-on-unpacked-2026/",
+    "pubDate": "Wed, 25 Feb 2026 18:01:00 GMT",
+    "source": "ZDNet",
+    "domain": "Enterprise IT",
+    "score": 5
+  },
+  {
+    "title": "Samsung Galaxy S26 Ultra vs. Galaxy S25 Ultra: I've tried both flagships, and here's my choice",
+    "link": "https://www.zdnet.com/article/samsung-galaxy-s26-ultra-vs-samsung-galaxy-s25-ultra/",
+    "pubDate": "Wed, 25 Feb 2026 18:00:58 GMT",
+    "source": "ZDNet",
+    "domain": "Enterprise IT",
+    "score": 5
+  },
+  {
+    "title": "Every Samsung Galaxy S26 model compared: Should you buy the base, Plus, or Ultra?",
+    "link": "https://www.zdnet.com/article/samsung-galaxy-s26-phones-compared-unpacked-2026/",
+    "pubDate": "Wed, 25 Feb 2026 18:00:57 GMT",
+    "source": "ZDNet",
+    "domain": "Enterprise IT",
+    "score": 5
+  },
+  {
+    "title": "Google announces new Android AI features coming to the Galaxy S26 and Pixel 10 series",
+    "link": "https://www.engadget.com/ai/google-announces-new-android-ai-features-coming-to-the-galaxy-s26-and-pixel-10-series-180039674.html?src=rss",
+    "pubDate": "Wed, 25 Feb 2026 18:00:39 +0000",
+    "source": "Engadget",
+    "domain": "Consumer Tech",
+    "score": 5
+  },
+  {
+    "title": "Samsung Galaxy S26 hands-on: A lot more of the same for a little more money",
+    "link": "https://www.engadget.com/mobile/smartphones/samsung-galaxy-s26-hands-on-launch-date-price-180005654.html?src=rss",
+    "pubDate": "Wed, 25 Feb 2026 18:00:05 +0000",
+    "source": "Engadget",
+    "domain": "Consumer Tech",
+    "score": 5
+  },
+  {
+    "title": "Gemini can now automate some multi-step tasks on Android",
+    "link": "https://techcrunch.com/2026/02/25/gemini-can-now-automate-some-multi-step-tasks-on-android/",
+    "pubDate": "Wed, 25 Feb 2026 18:00:00 +0000",
+    "source": "TechCrunch",
+    "domain": "Tech/Startup",
+    "score": 5
+  },
+  {
+    "title": "Gemini is getting its first agentic capabilities",
+    "link": "https://www.theverge.com/tech/884210/google-gemini-samsung-s26-pixel-10-uber",
+    "pubDate": "2026-02-25T18:00:00.000Z",
+    "source": "TheVerge",
+    "domain": "Tech/Gadgets",
+    "score": 5
+  },
+  {
+    "title": "The Galaxy S26 and S26 Plus are more of the same for more money",
+    "link": "https://www.theverge.com/tech/884239/samsung-galaxy-s26-plus-price-specs-gemini",
+    "pubDate": "2026-02-25T18:00:00.000Z",
+    "source": "TheVerge",
+    "domain": "Tech/Gadgets",
+    "score": 5
+  },
+  {
+    "title": "I’m super impressed with the Galaxy S26 Ultra’s new Privacy Display",
+    "link": "https://www.theverge.com/tech/884337/samsung-galaxy-s26-ultra-privacy-display-price",
+    "pubDate": "2026-02-25T18:00:00.000Z",
+    "source": "TheVerge",
+    "domain": "Tech/Gadgets",
+    "score": 5
+  },
+  {
+    "title": "Samsung’s still chasing the AirPods with its new Galaxy Buds 4 and Buds 4 Pro",
+    "link": "https://www.theverge.com/tech/884434/samsung-galaxy-buds-4-pro-unpacked-2026-announcement",
+    "pubDate": "2026-02-25T18:00:00.000Z",
+    "source": "TheVerge",
+    "domain": "Tech/Gadgets",
+    "score": 5
+  },
+  {
+    "title": "Samsung's redesigned Galaxy Buds 4 lineup has retooled sound, improved ANC and new features",
+    "link": "https://www.engadget.com/audio/headphones/samsungs-redesigned-galaxy-buds-4-lineup-has-retooled-sound-improved-anc-and-new-features-180000718.html?src=rss",
+    "pubDate": "Wed, 25 Feb 2026 18:00:00 +0000",
+    "source": "Engadget",
+    "domain": "Consumer Tech",
+    "score": 5
+  },
+  {
+    "title": "Samsung's Galaxy S26 Ultra offers a subtle set of hardware improvements",
+    "link": "https://www.engadget.com/mobile/smartphones/samsungs-galaxy-s26-ultra-offers-a-subtle-set-of-hardware-improvements-180000725.html?src=rss",
+    "pubDate": "Wed, 25 Feb 2026 18:00:00 +0000",
+    "source": "Engadget",
+    "domain": "Consumer Tech",
+    "score": 5
+  },
+  {
+    "title": "Everything announced at Samsung Unpacked: Galaxy S26 lineup and more",
+    "link": "https://www.engadget.com/gaming/playstation/everything-announced-at-samsung-unpacked-galaxy-s26-lineup-and-more-180000129.html?src=rss",
+    "pubDate": "Wed, 25 Feb 2026 18:00:00 +0000",
+    "source": "Engadget",
+    "domain": "Consumer Tech",
+    "score": 5
+  },
+  {
+    "title": "Google's Circle to Search can now identify multiple objects in an image",
+    "link": "https://www.engadget.com/mobile/smartphones/googles-circle-to-search-can-now-identify-multiple-objects-in-an-image-180000385.html?src=rss",
+    "pubDate": "Wed, 25 Feb 2026 18:00:00 +0000",
+    "source": "Engadget",
+    "domain": "Consumer Tech",
+    "score": 5
+  },
+  {
+    "title": "Samsung Galaxy S26 Ultra hands-on: Meaningful tweaks plus a slick new Privacy Display",
+    "link": "https://www.engadget.com/mobile/smartphones/samsung-galaxy-s26-ultra-hands-on-meaningful-tweaks-plus-a-slick-new-privacy-display-180000057.html?src=rss",
+    "pubDate": "Wed, 25 Feb 2026 18:00:00 +0000",
+    "source": "Engadget",
+    "domain": "Consumer Tech",
+    "score": 5
+  },
+  {
+    "title": "Samsung's S26 and S26+ offer familiar designs, Snapdragon 8 Gen 5 chips and new software features",
+    "link": "https://www.engadget.com/mobile/smartphones/samsungs-s26-and-s26-offer-familiar-designs-snapdragon-8-gen-5-chips-and-new-software-features-180000224.html?src=rss",
+    "pubDate": "Wed, 25 Feb 2026 18:00:00 +0000",
+    "source": "Engadget",
+    "domain": "Consumer Tech",
+    "score": 5
+  },
+  {
+    "title": "A livestream of Samsung Galaxy Unpacked February 2026 (Samsung on YouTube)",
+    "link": "http://www.techmeme.com/260225/p29#a260225p29",
+    "pubDate": "Wed, 25 Feb 2026 12:56:48 -0500",
+    "source": "TechMeme",
+    "domain": "Tech Aggregator",
+    "score": 5
+  },
+  {
+    "title": "om",
+    "link": "https://www.om-language.com/",
+    "pubDate": "2026-02-25T17:48:21.000Z",
+    "source": "HackerNews",
+    "domain": "Tech/Community",
+    "score": 17
+  },
+  {
+    "title": "Google Disrupts UNC2814 GRIDTIDE Campaign After 53 Breaches Across 42 Countries",
+    "link": "https://thehackernews.com/2026/02/google-disrupts-unc2814-gridtide.html",
+    "pubDate": "Wed, 25 Feb 2026 23:16:00 +0530",
+    "source": "TheHackerNews",
+    "domain": "CyberSecurity",
+    "score": 5
+  },
+  {
+    "title": "OpenAI COO says ads will be ‘an iterative process’",
+    "link": "https://techcrunch.com/2026/02/25/openai-coo-says-ads-will-be-an-iterative-process/",
+    "pubDate": "Wed, 25 Feb 2026 17:37:37 +0000",
+    "source": "TechCrunch",
+    "domain": "Tech/Startup",
+    "score": 5
+  },
+  {
+    "title": "Sandboxes won't save you from OpenClaw",
+    "link": "https://tachyon.so/blog/sandboxes-wont-save-you",
+    "pubDate": "2026-02-25T17:37:04.000Z",
+    "source": "HackerNews",
+    "domain": "Tech/Community",
+    "score": 43
+  },
+  {
+    "title": "Windows 11 Notepad to support markdown",
+    "link": "https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/",
+    "pubDate": "Wed, 25 Feb 2026 11:16:59 -0600",
+    "source": "Lobsters",
+    "domain": "Dev Community",
+    "score": 5
+  },
+  {
+    "title": "Trellis AI (YC W24) is hiring deployment lead to accelerate medication access",
+    "link": "https://www.ycombinator.com/companies/trellis-ai/jobs/7ZlvQkN-lead-deployment-strategist",
+    "pubDate": "2026-02-25T17:02:12.000Z",
+    "source": "HackerNews",
+    "domain": "Tech/Community",
+    "score": 1
+  },
+  {
+    "title": "Live: Samsung unveils new Galaxy phones",
+    "link": "https://www.theverge.com/tech/881355/live-blog-samsung-galaxy-unpacked-2026",
+    "pubDate": "2026-02-25T17:00:00.000Z",
+    "source": "TheVerge",
+    "domain": "Tech/Gadgets",
+    "score": 5
+  },
+  {
+    "title": "Samsung Unpacked 2026: live updates from the Galaxy S26 announcement event",
+    "link": "https://www.theverge.com/tech/883932/samsung-unpacked-2026-live-updates-galaxy-s26-announcement",
+    "pubDate": "2026-02-25T17:00:00.000Z",
+    "source": "TheVerge",
+    "domain": "Tech/Gadgets",
+    "score": 5
+  },
+  {
+    "title": "Claude Code Flaws Allow Remote Code Execution and API Key Exfiltration",
+    "link": "https://thehackernews.com/2026/02/claude-code-flaws-allow-remote-code.html",
+    "pubDate": "Wed, 25 Feb 2026 22:30:00 +0530",
+    "source": "TheHackerNews",
+    "domain": "CyberSecurity",
+    "score": 5
+  },
+  {
+    "title": "OpenClaw creator’s advice to AI builders is to be more playful and allow yourself time to improve",
+    "link": "https://techcrunch.com/2026/02/25/openclaw-creators-advice-to-ai-builders-is-to-be-more-playful-and-allow-yourself-time-to-improve/",
+    "pubDate": "Wed, 25 Feb 2026 16:54:46 +0000",
+    "source": "TechCrunch",
+    "domain": "Tech/Startup",
+    "score": 5
+  },
+  {
+    "title": "Kalshi says it has suspended an editor for MrBeast and a former GOP California gubernatorial candidate for insider trading, its first public enforcement action (Bobby Allyn/NPR)",
+    "link": "http://www.techmeme.com/260225/p28#a260225p28",
+    "pubDate": "Wed, 25 Feb 2026 11:50:01 -0500",
+    "source": "TechMeme",
+    "domain": "Tech Aggregator",
+    "score": 5
+  },
+  {
+    "title": "Following 35% growth, solar has passed hydro on US grid",
+    "link": "https://arstechnica.com/science/2026/02/final-2025-data-is-in-us-energy-use-is-up-as-solar-passes-hydro/",
+    "pubDate": "2026-02-25T16:44:54.000Z",
+    "source": "HackerNews",
+    "domain": "Tech/Community",
+    "score": 141
+  },
+  {
+    "title": "Malicious Next.js Repos Target Developers Via Fake Job Interviews",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/malicious-nextjs-repos-developers-fake-job-interviews",
+    "pubDate": "Wed, 25 Feb 2026 16:42:00 GMT",
+    "source": "DarkReading",
+    "domain": "CyberSecurity",
+    "score": 5
+  },
+  {
+    "title": "The Misuses of the University",
+    "link": "https://www.publicbooks.org/the-misuses-of-the-university/",
+    "pubDate": "2026-02-25T16:38:40.000Z",
+    "source": "HackerNews",
+    "domain": "Tech/Community",
+    "score": 66
+  },
+  {
+    "title": "Bus stop balancing is fast, cheap, and effective",
+    "link": "https://worksinprogress.co/issue/the-united-states-needs-fewer-bus-stops/",
+    "pubDate": "2026-02-25T16:31:26.000Z",
+    "source": "HackerNews",
+    "domain": "Tech/Community",
+    "score": 134
+  },
+  {
+    "title": "Court records: the FBI subpoenaed X for details about Grok prompts a man allegedly used to create 200+ sexual deepfakes of a woman he knew in real life (Jason Koebler/404 Media)",
+    "link": "http://www.techmeme.com/260225/p27#a260225p27",
+    "pubDate": "Wed, 25 Feb 2026 11:30:02 -0500",
+    "source": "TechMeme",
+    "domain": "Tech Aggregator",
+    "score": 5
+  },
+  {
+    "title": "[Update] Data Breach On YES Bank-BookMyForex Cards Led To ₹7.63 Cr Loss",
+    "link": "https://inc42.com/buzz/yes-bank-bookmyforex-cards-see-unauthorised-transactions/",
+    "pubDate": "Wed, 25 Feb 2026 16:23:13 +0000",
+    "source": "Inc42",
+    "domain": "Startups/VC/India",
+    "score": 5
+  },
+  {
+    "title": "Spotify&#8217;s Smart Reorder treats your playlists like a DJ set",
+    "link": "https://www.theverge.com/entertainment/884399/spotify-mix-smart-reorder-feature",
+    "pubDate": "2026-02-25T16:16:11.000Z",
+    "source": "TheVerge",
+    "domain": "Tech/Gadgets",
+    "score": 5
+  },
+  {
+    "title": "MyGate Trims FY25 Loss By 61% To ₹15.4 Cr",
+    "link": "https://inc42.com/buzz/mygate-trims-fy25-loss-by-61-to-%e2%82%b915-4-cr/",
+    "pubDate": "Wed, 25 Feb 2026 16:02:32 +0000",
+    "source": "Inc42",
+    "domain": "Startups/VC/India",
+    "score": 5
+  },
+  {
+    "title": "Have hard-won scaling lessons to share? Take the stage at TechCrunch Founder Summit 2026 ",
+    "link": "https://techcrunch.com/2026/02/25/have-hard-won-scaling-lessons-to-share-take-the-stage-at-techcrunch-founder-summit/",
+    "pubDate": "Wed, 25 Feb 2026 16:00:00 +0000",
+    "source": "TechCrunch",
+    "domain": "Tech/Startup",
+    "score": 5
+  },
+  {
+    "title": "About 12% of US teens turn to AI for emotional support or advice",
+    "link": "https://techcrunch.com/2026/02/25/about-12-of-u-s-teens-turn-to-ai-for-emotional-support-or-advice/",
+    "pubDate": "Wed, 25 Feb 2026 15:52:03 +0000",
+    "source": "TechCrunch",
+    "domain": "Tech/Startup",
+    "score": 5
+  },
+  {
+    "title": "Israel-based Gambit Security, which offers an AI-native cyber resilience platform that autonomously maps infrastructure, raised $61M across seed and Series A (Globes)",
+    "link": "http://www.techmeme.com/260225/p26#a260225p26",
+    "pubDate": "Wed, 25 Feb 2026 10:45:01 -0500",
+    "source": "TechMeme",
+    "domain": "Tech Aggregator",
+    "score": 5
+  },
+  {
+    "title": "GNU Texmacs",
+    "link": "https://www.texmacs.org/tmweb/home/welcome.en.html",
+    "pubDate": "2026-02-25T15:37:29.000Z",
+    "source": "HackerNews",
+    "domain": "Tech/Community",
+    "score": 57
+  },
+  {
+    "title": "Fanttik’s foldable V10 Apex vacuum is on sale for the lowest price we’ve seen",
+    "link": "https://www.theverge.com/gadgets/883696/fanttik-fold-v10-apex-foldable-car-vacuum-astro-bot-ps5-deal-sale",
+    "pubDate": "2026-02-25T15:33:42.000Z",
+    "source": "TheVerge",
+    "domain": "Tech/Gadgets",
+    "score": 5
+  },
+  {
+    "title": "Americans now listen to podcasts more often than talk radio, study shows",
+    "link": "https://techcrunch.com/2026/02/25/americans-now-listen-to-podcasts-more-often-than-talk-radio-study-shows/",
+    "pubDate": "Wed, 25 Feb 2026 15:29:52 +0000",
+    "source": "TechCrunch",
+    "domain": "Tech/Startup",
+    "score": 5
+  },
+  {
+    "title": "Amazon&#8217;s AGI lab leader is leaving",
+    "link": "https://www.theverge.com/tech/884372/amazon-agi-lab-leader-david-luan-departure",
+    "pubDate": "2026-02-25T15:24:39.000Z",
+    "source": "TheVerge",
+    "domain": "Tech/Gadgets",
+    "score": 5
+  },
+  {
+    "title": "SLH Offers $500–$1,000 Per Call to Recruit Women for IT Help Desk Vishing Attacks",
+    "link": "https://thehackernews.com/2026/02/slh-offers-5001000-per-call-to-recruit.html",
+    "pubDate": "Wed, 25 Feb 2026 20:36:00 +0530",
+    "source": "TheHackerNews",
+    "domain": "CyberSecurity",
+    "score": 5
+  },
+  {
+    "title": "3 days left: Save up to $680 on your TechCrunch Disrupt 2026 ticket",
+    "link": "https://techcrunch.com/2026/02/25/3-days-left-save-up-to-680-on-your-techcrunch-disrupt-2026-ticket/",
+    "pubDate": "Wed, 25 Feb 2026 15:00:00 +0000",
+    "source": "TechCrunch",
+    "domain": "Tech/Startup",
+    "score": 5
+  },
+  {
+    "title": "US tells diplomats to lobby against foreign data sovereignty laws",
+    "link": "https://techcrunch.com/2026/02/25/us-tells-diplomats-to-lobby-against-foreign-data-sovereignty-laws/",
+    "pubDate": "Wed, 25 Feb 2026 14:56:52 +0000",
+    "source": "TechCrunch",
+    "domain": "Tech/Startup",
+    "score": 5
+  },
+  {
+    "title": "New accounts on HN 10x more likely to use em-dashes",
+    "link": "https://www.marginalia.nu/weird-ai-crap/hn/",
+    "pubDate": "2026-02-25T14:37:21.000Z",
+    "source": "HackerNews",
+    "domain": "Tech/Community",
+    "score": 277
+  },
+  {
+    "title": "Top 5 Ways Broken Triage Increases Business Risk Instead of Reducing It",
+    "link": "https://thehackernews.com/2026/02/top-5-ways-broken-triage-increases.html",
+    "pubDate": "Wed, 25 Feb 2026 20:00:00 +0530",
+    "source": "TheHackerNews",
+    "domain": "CyberSecurity",
+    "score": 5
+  },
+  {
+    "title": "Oyo Rooms parent appoints former SEBI chairman Ajay Tyagi to board ahead of IPO\r\n",
+    "link": "https://yourstory.com/2026/02/oyo-rooms-parent-appoints-former-sebi-chairman-ajay-tyagi-board-ahead-ipo",
+    "pubDate": "Wed, 25 Feb 2026 14:24:48 GMT",
+    "source": "YourStory",
+    "domain": "Startups/VC/Asia",
+    "score": 5
+  },
+  {
+    "title": "Tests Are The New Moat",
+    "link": "https://saewitz.com/tests-are-the-new-moat",
+    "pubDate": "Wed, 25 Feb 2026 08:23:13 -0600",
+    "source": "Lobsters",
+    "domain": "Dev Community",
+    "score": 5
+  },
+  {
+    "title": "Launch HN: TeamOut (YC W22) – AI agent for planning company retreats",
+    "link": "https://app.teamout.com/ai",
+    "pubDate": "Wed, 25 Feb 2026 14:02:02 +0000",
+    "source": "YCombinatorLaunches",
+    "domain": "Startups/VC",
+    "score": 5
+  },
+  {
+    "title": "Harbinger acquires autonomous driving company Phantom AI",
+    "link": "https://techcrunch.com/2026/02/25/harbinger-acquires-autonomous-driving-company-phantom-ai/",
+    "pubDate": "Wed, 25 Feb 2026 14:00:00 +0000",
+    "source": "TechCrunch",
+    "domain": "Tech/Startup",
+    "score": 5
+  },
+  {
+    "title": "Jira’s latest update allows AI agents and humans to work side by side",
+    "link": "https://techcrunch.com/2026/02/25/jiras-latest-update-allows-ai-agents-and-humans-to-work-side-by-side/",
+    "pubDate": "Wed, 25 Feb 2026 14:00:00 +0000",
+    "source": "TechCrunch",
+    "domain": "Tech/Startup",
+    "score": 5
+  },
+  {
+    "title": "Why 'Call This Number' TOAD Emails Beat Gateways",
+    "link": "https://www.darkreading.com/threat-intelligence/why-call-this-number-toad-emails-beat-gateways",
+    "pubDate": "Wed, 25 Feb 2026 14:00:00 GMT",
+    "source": "DarkReading",
+    "domain": "CyberSecurity",
+    "score": 5
+  },
+  {
+    "title": "Language-Oriented Programming with Racket (2019)",
+    "link": "https://www.youtube.com/watch?v=z8Pz4bJV3Tk",
+    "pubDate": "Wed, 25 Feb 2026 07:50:34 -0600",
+    "source": "Lobsters",
+    "domain": "Dev Community",
+    "score": 5
+  },
+  {
+    "title": "Never buy a .online domain",
+    "link": "https://www.0xsid.com/blog/online-tld-is-pain",
+    "pubDate": "2026-02-25T13:31:17.000Z",
+    "source": "HackerNews",
+    "domain": "Tech/Community",
+    "score": 518
+  },
+  {
+    "title": "Aliasing in Audio, Easily Explained: From Wagon Wheels to Waveforms",
+    "link": "https://towardsdatascience.com/aliasing-in-audio-easily-explained-from-wagon-wheels-to-waveforms/",
+    "pubDate": "Wed, 25 Feb 2026 13:30:00 +0000",
+    "source": "TowardsDataScience",
+    "domain": "AI/DataScience",
+    "score": 5
+  },
+  {
+    "title": "Supplement Startup ZeroHarm Sciences Nets ₹65 Cr To Expand Overseas",
+    "link": "https://inc42.com/buzz/supplement-startup-zeroharm-sciences-nets-%e2%82%b965-cr-to-expand-overseas/",
+    "pubDate": "Wed, 25 Feb 2026 13:17:55 +0000",
+    "source": "Inc42",
+    "domain": "Startups/VC/India",
+    "score": 5
+  },
+  {
+    "title": "Decision fatigue: Why Zuckerberg wears the same shirt",
+    "link": "https://yourstory.com/2026/02/decision-fatigue-zuckerberg-uniform",
+    "pubDate": "Wed, 25 Feb 2026 13:13:00 GMT",
+    "source": "YourStory",
+    "domain": "Startups/VC/Asia",
+    "score": 5
+  },
+  {
+    "title": "The Download: introducing the Crime issue",
+    "link": "https://www.technologyreview.com/2026/02/25/1133653/the-download-introducing-the-crime-issue/",
+    "pubDate": "Wed, 25 Feb 2026 13:10:00 +0000",
+    "source": "MITTechReview",
+    "domain": "Tech/Science",
+    "score": 5
+  },
+  {
+    "title": "Your system is fine. Your users aren't",
+    "link": "https://blog.incrementalforgetting.tech/p/your-system-is-fine-your-users-arent",
+    "pubDate": "Wed, 25 Feb 2026 07:07:01 -0600",
+    "source": "Lobsters",
+    "domain": "Dev Community",
+    "score": 5
+  },
+  {
+    "title": "Wootzwork raises $6.6M in Series A led by Z47\r\n\r\n",
+    "link": "https://yourstory.com/2026/02/wootzwork-raises-66-million-in-series-a-led-by-z47",
+    "pubDate": "Wed, 25 Feb 2026 12:45:12 GMT",
+    "source": "YourStory",
+    "domain": "Startups/VC/Asia",
+    "score": 5
+  },
+  {
+    "title": "Malicious NuGet Packages Stole ASP.NET Data; npm Package Dropped Malware",
+    "link": "https://thehackernews.com/2026/02/malicious-nuget-packages-stole-aspnet.html",
+    "pubDate": "Wed, 25 Feb 2026 18:13:00 +0530",
+    "source": "TheHackerNews",
+    "domain": "CyberSecurity",
+    "score": 5
+  },
+  {
+    "title": "BillDesk To Acquire Worldline India’s Payment Businesses",
+    "link": "https://inc42.com/buzz/billdesk-to-acquire-worldline-indias-payment-businesses/",
+    "pubDate": "Wed, 25 Feb 2026 12:38:34 +0000",
+    "source": "Inc42",
+    "domain": "Startups/VC/India",
+    "score": 5
+  },
+  {
+    "title": "Startup news and updates: Daily roundup (February 25, 2026)",
+    "link": "https://yourstory.com/2026/02/startup-news-and-updates-daily-roundup-february-25-2026",
+    "pubDate": "Wed, 25 Feb 2026 12:24:39 GMT",
+    "source": "YourStory",
+    "domain": "Startups/VC/Asia",
+    "score": 5
+  },
+  {
+    "title": "How this startup is showing that voice-first AI can scale in clinical care for root cause analysis\r\n\r\n",
+    "link": "https://yourstory.com/2026/02/startup-showing-voice-first-ai-scale-clinical-care-root-cause-analysis",
+    "pubDate": "Wed, 25 Feb 2026 12:03:28 GMT",
+    "source": "YourStory",
+    "domain": "Startups/VC/Asia",
+    "score": 5
+  },
+  {
+    "title": "Poisoning AI Training Data",
+    "link": "https://www.schneier.com/blog/archives/2026/02/poisoning-ai-training-data.html",
+    "pubDate": "Wed, 25 Feb 2026 12:01:23 +0000",
+    "source": "SchneierOnSecurity",
+    "domain": "CyberSecurity",
+    "score": 5
+  },
+  {
+    "title": "How to Define the Modeling Scope of an Internal Credit Risk Model",
+    "link": "https://towardsdatascience.com/how-to-define-the-modeling-scope-of-an-internal-credit-risk-model/",
+    "pubDate": "Wed, 25 Feb 2026 12:00:00 +0000",
+    "source": "TowardsDataScience",
+    "domain": "AI/DataScience",
+    "score": 5
+  },
+  {
+    "title": "'Richter Scale' Model Measures Magnitude of OT Cyber Incidents",
+    "link": "https://www.darkreading.com/ics-ot-security/richter-scale-model-measures-cyber-incidents",
+    "pubDate": "Wed, 25 Feb 2026 12:00:00 GMT",
+    "source": "DarkReading",
+    "domain": "CyberSecurity",
+    "score": 5
+  },
+  {
+    "title": "Wootzwork Nets $6.6 Mn To Scale Global OEM Manufacturing",
+    "link": "https://inc42.com/buzz/wootzwork-nets-6-6-mn-to-scale-global-oem-manufacturing/",
+    "pubDate": "Wed, 25 Feb 2026 11:48:10 +0000",
+    "source": "Inc42",
+    "domain": "Startups/VC/India",
+    "score": 5
+  },
+  {
+    "title": "Karnataka CID Searches Jar’s Premises For Potential Violations",
+    "link": "https://inc42.com/buzz/karnataka-cid-searches-jars-premises-for-potential-violations/",
+    "pubDate": "Wed, 25 Feb 2026 11:40:37 +0000",
+    "source": "Inc42",
+    "domain": "Startups/VC/India",
+    "score": 5
+  },
+  {
+    "title": "ZeroHarm Sciences raises Rs 65 Cr led by Kotak Life Sciences Fund",
+    "link": "https://yourstory.com/2026/02/zeroharm-sciences-raises-rs-65-cr-led-by-kotak-life-sciences-fund",
+    "pubDate": "Wed, 25 Feb 2026 11:27:21 GMT",
+    "source": "YourStory",
+    "domain": "Startups/VC/Asia",
+    "score": 5
+  },
+  {
+    "title": "Listen to Earth’s rumbling, secret soundtrack",
+    "link": "https://www.technologyreview.com/2026/02/25/1132829/listen-earths-rumbling-secret-soundtrack/",
+    "pubDate": "Wed, 25 Feb 2026 11:00:00 +0000",
+    "source": "MITTechReview",
+    "domain": "Tech/Science",
+    "score": 5
+  },
+  {
+    "title": "3 things Juliet Beauchamp is into right now",
+    "link": "https://www.technologyreview.com/2026/02/25/1132836/3-things-juliet-beauchamp/",
+    "pubDate": "Wed, 25 Feb 2026 11:00:00 +0000",
+    "source": "MITTechReview",
+    "domain": "Tech/Science",
+    "score": 5
+  },
+  {
+    "title": "Now is a good time for doing crime",
+    "link": "https://www.technologyreview.com/2026/02/25/1132840/editors-letter-march-2026/",
+    "pubDate": "Wed, 25 Feb 2026 11:00:00 +0000",
+    "source": "MITTechReview",
+    "domain": "Tech/Science",
+    "score": 5
+  },
+  {
+    "title": "Manual Processes Are Putting National Security at Risk",
+    "link": "https://thehackernews.com/2026/02/manual-processes-are-putting-national.html",
+    "pubDate": "Wed, 25 Feb 2026 16:30:00 +0530",
+    "source": "TheHackerNews",
+    "domain": "CyberSecurity",
+    "score": 5
+  },
+  {
+    "title": "The best AI tools you're not using yet (2026 edition)",
+    "link": "https://yourstory.com/2026/02/ai-tools-2026-edition",
+    "pubDate": "Wed, 25 Feb 2026 10:50:00 GMT",
+    "source": "YourStory",
+    "domain": "Startups/VC/Asia",
+    "score": 5
+  },
+  {
+    "title": "TAC Infosec Shares Slump 16% Amid Global Cybersecurity Selloff",
+    "link": "https://inc42.com/buzz/tac-infosec-shares-slump-16-amid-global-cybersecurity-selloff/",
+    "pubDate": "Wed, 25 Feb 2026 10:10:54 +0000",
+    "source": "Inc42",
+    "domain": "Startups/VC/India",
+    "score": 5
+  }
+]

@@ -1,0 +1,250 @@
+[
+    {
+        "cluster_title": "黑客利用 Claude 攻击墨西哥多个政府机构",
+        "domain": "网络安全",
+        "companies": [
+            "Anthropic",
+            "Mexican Government Agencies"
+        ],
+        "summary": "有黑客成功利用了 Anthropic 旗下的 Claude 聊天机器人，对墨西哥的多个官方政府部门发起了网络攻击。",
+        "heat_score": 9,
+        "sources_links": [
+            "https://www.engadget.com/ai/hacker-used-anthropics-claude-chatbot-to-attack-multiple-government-agencies-in-mexico-171237255.html?src=rss"
+        ]
+    },
+    {
+        "cluster_title": "亚马逊终结开放世界赛车游戏项目",
+        "domain": "游戏与娱乐",
+        "companies": [
+            "Amazon"
+        ],
+        "summary": "亚马逊公司决定放弃开发一款由前《极限竞速：地平线》开发人员主导的开放世界赛车游戏。",
+        "heat_score": 7,
+        "sources_links": [
+            "https://www.engadget.com/gaming/amazon-abandons-open-world-racing-game-by-former-forza-horizon-devs-170234100.html?src=rss"
+        ]
+    },
+    {
+        "cluster_title": "三星 Galaxy S26 发布会震撼全场",
+        "domain": "消费电子与硬件",
+        "companies": [
+            "Samsung"
+        ],
+        "summary": "三星在 Unpacked 2026 活动上正式揭晓了其最新旗舰手机 Galaxy S26 系列的各项重磅细节。",
+        "heat_score": 9,
+        "sources_links": [
+            "https://www.theverge.com/tech/881355/live-blog-samsung-galaxy-unpacked-2026",
+            "https://www.theverge.com/tech/883932/samsung-unpacked-2026-live-updates-galaxy-s26-announcement"
+        ]
+    },
+    {
+        "cluster_title": "Windows 11 记事本迎来 Markdown 史诗级支持",
+        "domain": "操作系统与软件生态",
+        "companies": [
+            "Microsoft"
+        ],
+        "summary": "微软 Windows 11 系统自带的记事本（Notepad）终于开始灰度推送对 Markdown 语法的原生支持。",
+        "heat_score": 8,
+        "sources_links": [
+            "https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/"
+        ]
+    },
+    {
+        "cluster_title": "OpenClaw 创始人的劝告：在 AI 时代多一些“玩耍”",
+        "domain": "AI 观点与洞察",
+        "companies": [
+            "OpenClaw"
+        ],
+        "summary": "知名 AI 项目 OpenClaw 的提出者呼吁所有 AI 从业者不要急于求成，多保持一些好奇心和玩耍的心态来开发模型。",
+        "heat_score": 7,
+        "sources_links": [
+            "https://techcrunch.com/2026/02/25/openclaw-creators-advice-to-ai-builders-is-to-be-more-playful-and-allow-yourself-time-to-improve/"
+        ]
+    },
+    {
+        "cluster_title": "Perplexity 会是更安全的 OpenClaw 吗？",
+        "domain": "AI 大模型动态",
+        "companies": [
+            "Perplexity",
+            "OpenClaw"
+        ],
+        "summary": "随着 Perplexity 推出了其带有屏幕控制能力的新版本，业界开始剖析它的运行原理解析其安全性是否超越了 OpenClaw。",
+        "heat_score": 7,
+        "sources_links": [
+            "https://www.zdnet.com/article/perplexity-computer-openclaw/"
+        ]
+    },
+    {
+        "cluster_title": "Spotify 新功能：彻底颠覆你的播放列表",
+        "domain": "数字消费与流媒体",
+        "companies": [
+            "Spotify"
+        ],
+        "summary": "Spotify 推出了一项名为 Smart Reorder 的全新功能，旨在像专业 DJ 一样根据节奏和情绪智能地重排用户歌单。",
+        "heat_score": 7,
+        "sources_links": [
+            "https://www.theverge.com/entertainment/884399/spotify-mix-smart-reorder-feature"
+        ]
+    },
+    {
+        "cluster_title": "X 平台被强制要求分享关于制造 AI 涩情照片的提示词",
+        "domain": "科技伦理与政策",
+        "companies": [
+            "X (Twitter)",
+            "Grok"
+        ],
+        "summary": "法庭记录显示，FBI 曾向 X 平台发出传票，强制其提供关于一名男子涉嫌使用 Grok 大模型生成数百张现实女性色情照片的详细提示词证据。",
+        "heat_score": 9,
+        "sources_links": [
+            "http://www.techmeme.com/260225/p27#a260225p27"
+        ]
+    },
+    {
+        "cluster_title": "新型恶意代码库利用“假面试”专盯前端开发者",
+        "domain": "网络安全",
+        "companies": [],
+        "summary": "安全研究员发现一种新型恶意 Next.js 代码库，该代码库通过伪造在线岗位面试流程将目标锁定无辜的开发者并进行投毒。",
+        "heat_score": 7,
+        "sources_links": [
+            "https://www.darkreading.com/cyberattacks-data-breaches/malicious-nextjs-repos-developers-fake-job-interviews"
+        ]
+    },
+    {
+        "cluster_title": "印度银行遭遇数据泄露，导致巨额资金损失",
+        "domain": "金融科技与安全",
+        "companies": [
+            "YES Bank",
+            "BookMyForex"
+        ],
+        "summary": "YES Bank 与 BookMyForex 联名发行的信用卡因遭遇严重数据泄露，已经导致至少高达 7630 万卢比的未授权交易损失。",
+        "heat_score": 8,
+        "sources_links": [
+            "https://inc42.com/buzz/yes-bank-bookmyforex-cards-see-unauthorised-transactions/"
+        ]
+    },
+    {
+        "cluster_title": "丹麦政府宣布在2025年前弃用微软软件",
+        "domain": "企业软件与 IT",
+        "companies": [
+            "Microsoft",
+            "Danish Government"
+        ],
+        "summary": "丹麦数字机构宣布计划在2025年前停止使用微软的软件，以增强该国的数字独立性并摆脱供应商锁定。",
+        "heat_score": 9,
+        "sources_links": [
+            "https://therecord.media/denmark-digital-agency-microsoft-digital-independence"
+        ]
+    },
+    {
+        "cluster_title": "亚马逊为 Alexa 注入新灵魂：支持多重性格切换",
+        "domain": "AI 助手与智能家居",
+        "companies": [
+            "Amazon"
+        ],
+        "summary": "亚马逊为搭载 AI 能力的 Alexa+ 引入了全新的性格配置方案，用户现在可以让语音助手变得更友好、更直率甚至更放松。",
+        "heat_score": 8,
+        "sources_links": [
+            "https://techcrunch.com/2026/02/25/amazons-ai-powered-alexa-gets-new-personality-options/",
+            "https://www.theverge.com/tech/884269/amazon-alexa-plus-personality-styles-availability"
+        ]
+    },
+    {
+        "cluster_title": "美军方向 Anthropic 施压要求彻底放开模型访问权限",
+        "domain": "AI 政策与国防",
+        "companies": [
+            "Anthropic",
+            "Department of Defense"
+        ],
+        "summary": "皮特·海格塞斯（Pete Hegseth）被曝向人工智能先驱企业 Anthropic 施加压力，要求其完全服从美国国防部对于模型彻底访问权的要求。",
+        "heat_score": 8,
+        "sources_links": [
+            "https://arstechnica.com/ai/2026/02/pete-hegseth-wants-unfettered-access-to-anthropics-models-for-the-military/"
+        ]
+    },
+    {
+        "cluster_title": "号称挑战英伟达！AI 芯片初创 MatX 狂揽 5 亿美元融资",
+        "domain": "硬件与半导体",
+        "companies": [
+            "MatX",
+            "Nvidia"
+        ],
+        "summary": "将自己定位为“英伟达挑战者”的新锐 AI 芯片初创企业 MatX 刚刚宣布成功筹集了高达 5 亿美元的巨额资金。",
+        "heat_score": 9,
+        "sources_links": [
+            "https://techcrunch.com/2026/02/24/nvidia-challenger-ai-chip-startup-matx-raised-500m/"
+        ]
+    },
+    {
+        "cluster_title": "Claude Code 推出全新“远程控制”功能",
+        "domain": "开发者工具",
+        "companies": [
+            "Anthropic"
+        ],
+        "summary": "Anthropic 官方发布了关于 Claude Code 全新“远程控制”功能的文档，旨在进一步增强开发者与 AI 协同编程的互动性。",
+        "heat_score": 7,
+        "sources_links": [
+            "https://code.claude.com/docs/en/remote-control"
+        ]
+    },
+    {
+        "cluster_title": "Adobe Firefly 视频编辑器加入“自动生成初稿”黑科技",
+        "domain": "AI 工具与创意创作",
+        "companies": [
+            "Adobe"
+        ],
+        "summary": "Adobe Firefly 视频编辑器推出新功能，现已支持直接从凌乱的原始素材中自动生成具有逻辑连贯性的第一版视频剪辑初稿。",
+        "heat_score": 7,
+        "sources_links": [
+            "https://techcrunch.com/2026/02/25/adobe-fireflys-video-editor-can-now-automatically-create-a-first-draft-from-footage/"
+        ]
+    },
+    {
+        "cluster_title": "《生化危机：安魂曲》口碑解禁，全平台表现抢眼",
+        "domain": "游戏与娱乐",
+        "companies": [
+            "Capcom",
+            "Sony",
+            "Microsoft",
+            "Nintendo"
+        ],
+        "summary": "新发售的《生化危机：安魂曲》在各大媒体收获了广泛好评，评论称其成功融合了极致的恐怖元素，且在任天堂 Switch 2 上同样展现了令人惊艳的运行效果。",
+        "heat_score": 8,
+        "sources_links": [
+            "https://www.theverge.com/entertainment/884295/resident-evil-requiem-ask-me-anything",
+            "https://www.theverge.com/entertainment/883947/resident-evil-requiem-review-ps5-xbox-switch-2",
+            "https://www.theverge.com/games/883965/resident-evil-requiem-nintendo-switch-2-performance"
+        ]
+    },
+    {
+        "cluster_title": "亚马逊 AGI 实验室负责人离职",
+        "domain": "科技领袖与人才",
+        "companies": [
+            "Amazon"
+        ],
+        "summary": "一手主导亚马逊通用人工智能（AGI）研发工作的实验室负责人 David Luan 已确认从公司离职。",
+        "heat_score": 7,
+        "sources_links": [
+            "https://www.theverge.com/tech/884372/amazon-agi-lab-leader-david-luan-departure"
+        ]
+    },
+    {
+        "cluster_title": "印度 AI 浪潮下的残酷抉择：要用户不要利润",
+        "domain": "全球科技市场",
+        "companies": [],
+        "summary": "由于印度正经历着一波汹涌的 AI 发展热潮，当地很多科技公司正在牺牲近期的营收变现权，转而进行疯狂的跑马圈地以争夺用户规模。",
+        "heat_score": 6,
+        "sources_links": [
+            "https://techcrunch.com/2026/02/24/india-ai-boom-pushes-firms-to-trade-near-term-revenue-for-users/"
+        ]
+    },
+    {
+        "cluster_title": "12%的美国青少年正在向 AI 寻求情感寄托",
+        "domain": "AI 与社会影响",
+        "companies": [],
+        "summary": "一份最新的调研数据显示，大约有12%的美国青少年选择转而向身边的 AI 倾诉心声，寻求情感上的支持或是人生建议。",
+        "heat_score": 8,
+        "sources_links": [
+            "https://techcrunch.com/2026/02/25/about-12-of-u-s-teens-turn-to-ai-for-emotional-support-or-advice/"
+        ]
+    }
+]

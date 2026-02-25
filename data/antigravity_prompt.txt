@@ -1,0 +1,628 @@
+
+You are an expert Tech News Editor and Translator. 
+Please read the following JSON list of raw tech news headlines collected today.
+
+Your tasks:
+0. Selection: You MUST select exactly the top 20 most impactful and important "Story Events" from the provided list. Do not output more or less than 20 events.
+1. Deduplicate & Merge: Group similar news items into a single "Story Event".
+2. Categorize: Assign each "Story Event" to a broad domain (e.g., "AI & LLMs", "Hardware & Semiconductors", "Startups & Funding", "Consumer Tech").
+3. Identify Companies: List the main companies involved (e.g., "OpenAI", "Nvidia", "Apple", "Google").
+4. Translate & Summarize: Write a punchy, 1-2 sentence summary for the Story Event. You MUST write the summary and the cluster_title in **SIMPLIFIED CHINESE** (简体中文). 
+5. Score/Rank: Assign a heat_score (1 to 10) to the Story Event based on how many sources covered it and its perceived impact.
+
+OUTPUT FORMAT REQUIREMENT:
+You MUST output ONLY valid JSON in the exact format below, with NO markdown formatting (no ```json) around it. It must be an array of objects:
+[
+    {
+        "cluster_title": "简短抓人眼球的中文标题",
+        "domain": "AI 大模型动态",
+        "companies": ["Company1"],
+        "summary": "1到2句话的中文摘要，提取最核心的新闻点...",
+        "heat_score": 8,
+        "sources_links": ["link1", "link2"]
+    }
+]
+
+Raw News Data:
+[
+  {
+    "id": "https://www.0xsid.com/blog/online-tld-is-pain",
+    "title": "Never buy a .online domain",
+    "source": "HackerNews",
+    "score": 518
+  },
+  {
+    "id": "https://www.marginalia.nu/weird-ai-crap/hn/",
+    "title": "New accounts on HN 10x more likely to use em-dashes",
+    "source": "HackerNews",
+    "score": 277
+  },
+  {
+    "id": "https://arstechnica.com/science/2026/02/final-2025-data-is-in-us-energy-use-is-up-as-solar-passes-hydro/",
+    "title": "Following 35% growth, solar has passed hydro on US grid",
+    "source": "HackerNews",
+    "score": 141
+  },
+  {
+    "id": "https://worksinprogress.co/issue/the-united-states-needs-fewer-bus-stops/",
+    "title": "Bus stop balancing is fast, cheap, and effective",
+    "source": "HackerNews",
+    "score": 134
+  },
+  {
+    "id": "https://www.publicbooks.org/the-misuses-of-the-university/",
+    "title": "The Misuses of the University",
+    "source": "HackerNews",
+    "score": 66
+  },
+  {
+    "id": "https://www.texmacs.org/tmweb/home/welcome.en.html",
+    "title": "GNU Texmacs",
+    "source": "HackerNews",
+    "score": 57
+  },
+  {
+    "id": "https://tachyon.so/blog/sandboxes-wont-save-you",
+    "title": "Sandboxes won't save you from OpenClaw",
+    "source": "HackerNews",
+    "score": 43
+  },
+  {
+    "id": "https://www.om-language.com/",
+    "title": "om",
+    "source": "HackerNews",
+    "score": 17
+  },
+  {
+    "id": "https://towardsdatascience.com/breaking-the-host-memory-bottleneck/",
+    "title": "Breaking the Host Memory Bottleneck: How Peer Direct Transformed Gaudi’s Cloud Performance",
+    "source": "TowardsDataScience",
+    "score": 5
+  },
+  {
+    "id": "http://www.techmeme.com/260225/p38#a260225p38",
+    "title": "Sources: Thrive invested $1B in OpenAI in 2025 at a $285B valuation in a transaction akin to a call option; OpenAI was separately raising at a $830B valuation (Yuliya Chernova/Wall Street Journal)",
+    "source": "TechMeme",
+    "score": 5
+  },
+  {
+    "id": "http://www.techmeme.com/260225/p37#a260225p37",
+    "title": "Perplexity launches Perplexity Computer, \"a general-purpose digital worker\" that can route work across 19 AI models, available initially for Max subscribers (Jason Hiner/The Deep View)",
+    "source": "TechMeme",
+    "score": 5
+  },
+  {
+    "id": "https://www.engadget.com/ai/anthropic-weakens-its-safety-pledge-in-the-wake-of-the-pentagons-pressure-campaign-183436413.html?src=rss",
+    "title": "Anthropic weakens its safety pledge in the wake of the Pentagon's pressure campaign",
+    "source": "Engadget",
+    "score": 5
+  },
+  {
+    "id": "https://techcrunch.com/2026/02/25/waymo-to-begin-testing-in-chicago-and-charlotte/",
+    "title": "Waymo to begin testing in Chicago and Charlotte",
+    "source": "TechCrunch",
+    "score": 5
+  },
+  {
+    "id": "https://www.zdnet.com/article/verizon-samsung-galaxy-s26-plus-preorder-deal/",
+    "title": "Get the new Samsung Galaxy S26 Plus for free at Verizon - here's how",
+    "source": "ZDNet",
+    "score": 5
+  },
+  {
+    "id": "http://www.techmeme.com/260225/p36#a260225p36",
+    "title": "Google launches task automation for Gemini on Pixel 10 and Samsung Galaxy S26, enabling it to autonomously navigate apps like Uber and DoorDash (Allison Johnson/The Verge)",
+    "source": "TechMeme",
+    "score": 5
+  },
+  {
+    "id": "http://www.techmeme.com/260225/p35#a260225p35",
+    "title": "Hands-on with Galaxy S26 Ultra's Privacy Display: very impressive with a dual-pixel system that allows users to toggle viewing angles to prevent side-peeking (Allison Johnson/The Verge)",
+    "source": "TechMeme",
+    "score": 5
+  },
+  {
+    "id": "https://www.engadget.com/gaming/playstation/marchs-ps-plus-monthly-games-include-monster-hunter-rise-and-slime-rancher-2-182644562.html?src=rss",
+    "title": "March's PS Plus Monthly Games include Monster Hunter Rise and Slime Rancher 2",
+    "source": "Engadget",
+    "score": 5
+  },
+  {
+    "id": "http://www.techmeme.com/260225/p34#a260225p34",
+    "title": "Source: Amazon, Google, Meta, Microsoft, xAI, Oracle, and OpenAI will sign White House's initiative to build their own electricity supply for AI data centers (Emma Colton/Fox News)",
+    "source": "TechMeme",
+    "score": 5
+  },
+  {
+    "id": "https://www.zdnet.com/article/samsung-unpacked-02-25-2026-live-blog/",
+    "title": "Samsung Unpacked 2026 live blog: Updates on Galaxy S26 Ultra, preorder deals, and release dates",
+    "source": "ZDNet",
+    "score": 5
+  },
+  {
+    "id": "https://www.theverge.com/policy/884570/kalshi-insider-trading-mrbeast-fines",
+    "title": "Kalshi says it fined a MrBeast editor and a politician for insider trading",
+    "source": "TheVerge",
+    "score": 5
+  },
+  {
+    "id": "http://www.techmeme.com/260225/p33#a260225p33",
+    "title": "Samsung announces the Galaxy S26 and S26 Plus, featuring a Snapdragon 8 Elite Gen 5 for Galaxy chipset, starting at $899 and $1099, respectively, a $100 hike (Patrick Holland/CNET)",
+    "source": "TechMeme",
+    "score": 5
+  },
+  {
+    "id": "http://www.techmeme.com/260225/p32#a260225p32",
+    "title": "Samsung unveils the $1,299+ Galaxy S26 Ultra with a Privacy Display feature that limits the screen legibility, an all-new agentic AI, improved night mode, more (Prakhar Khanna/ZDNET)",
+    "source": "TechMeme",
+    "score": 5
+  },
+  {
+    "id": "https://www.engadget.com/mobile/smartphones/samsung-galaxy-s26-vs-galaxy-s25-whats-changed-and-which-one-should-you-buy-181515367.html?src=rss",
+    "title": "Samsung Galaxy S26 vs. Galaxy S25: What’s changed and which one should you buy?",
+    "source": "Engadget",
+    "score": 5
+  },
+  {
+    "id": "http://www.techmeme.com/260225/p31#a260225p31",
+    "title": "Samsung launches the $179 Galaxy Buds 4 and $249 Buds 4 Pro, keeping the AirPods-esque design, with better battery life and noise canceling, available March 11 (John Higgins/The Verge)",
+    "source": "TechMeme",
+    "score": 5
+  },
+  {
+    "id": "https://www.zdnet.com/article/how-to-preorder-the-samsung-galaxy-s26-series-and-the-new-galaxy-buds-4-pro/",
+    "title": "Preorder the Samsung Galaxy S26 now - here's how (and where to find deals)",
+    "source": "ZDNet",
+    "score": 5
+  },
+  {
+    "id": "https://www.engadget.com/mobile/smartphones/samsung-galaxy-s26-vs-s26-vs-s26-ultra-comparing-the-three-new-phones-181047172.html?src=rss",
+    "title": "Samsung Galaxy S26 vs. S26+ vs. S26 Ultra: Comparing the three new phones",
+    "source": "Engadget",
+    "score": 5
+  },
+  {
+    "id": "https://www.zdnet.com/article/how-to-watch-samsung-unpacked-2026/",
+    "title": "How to watch Samsung Unpacked 2026 right now - and what to expect",
+    "source": "ZDNet",
+    "score": 5
+  },
+  {
+    "id": "https://www.engadget.com/mobile/smartphones/how-to-pre-order-the-samsung-galaxy-s26-phones-and-galaxy-buds-4-180500976.html?src=rss",
+    "title": "How to pre-order the Samsung Galaxy S26 phones and Galaxy Buds 4",
+    "source": "Engadget",
+    "score": 5
+  },
+  {
+    "id": "http://www.techmeme.com/260225/p30#a260225p30",
+    "title": "A live blog of Samsung Galaxy Unpacked February 2026, where the company is announcing the Galaxy S26 series (The Verge)",
+    "source": "TechMeme",
+    "score": 5
+  },
+  {
+    "id": "https://www.zdnet.com/article/earbuds-with-cameras-unpacked-2026/",
+    "title": "Samsung's new Galaxy Buds 4 are boring - but what's next might creep you out",
+    "source": "ZDNet",
+    "score": 5
+  },
+  {
+    "id": "https://www.zdnet.com/article/best-samsung-galaxy-s26-cases/",
+    "title": "The best Samsung Galaxy S26 cases of 2026: Expert recommended",
+    "source": "ZDNet",
+    "score": 5
+  },
+  {
+    "id": "https://www.zdnet.com/article/samsung-galaxy-s26-ultra-vs-google-pixel-10-pro-xl/",
+    "title": "Samsung Galaxy S26 Ultra vs. Google Pixel 10 Pro XL: I compared both Androids, and this model wins",
+    "source": "ZDNet",
+    "score": 5
+  },
+  {
+    "id": "https://www.zdnet.com/article/5-phones-you-should-buy-instead-galaxy-s26-ultra/",
+    "title": "5 phones you should buy instead of the Samsung Galaxy S26 Ultra",
+    "source": "ZDNet",
+    "score": 5
+  },
+  {
+    "id": "https://www.zdnet.com/article/samsung-galaxy-s26-ultra-hands-on-unpacked-2026/",
+    "title": "I tried the Samsung Galaxy S26 Ultra and need the Privacy Display feature on my iPhone ASAP",
+    "source": "ZDNet",
+    "score": 5
+  },
+  {
+    "id": "https://www.zdnet.com/article/samsung-galaxy-s26-ultra-vs-samsung-galaxy-s25-ultra/",
+    "title": "Samsung Galaxy S26 Ultra vs. Galaxy S25 Ultra: I've tried both flagships, and here's my choice",
+    "source": "ZDNet",
+    "score": 5
+  },
+  {
+    "id": "https://www.zdnet.com/article/samsung-galaxy-s26-phones-compared-unpacked-2026/",
+    "title": "Every Samsung Galaxy S26 model compared: Should you buy the base, Plus, or Ultra?",
+    "source": "ZDNet",
+    "score": 5
+  },
+  {
+    "id": "https://www.engadget.com/ai/google-announces-new-android-ai-features-coming-to-the-galaxy-s26-and-pixel-10-series-180039674.html?src=rss",
+    "title": "Google announces new Android AI features coming to the Galaxy S26 and Pixel 10 series",
+    "source": "Engadget",
+    "score": 5
+  },
+  {
+    "id": "https://www.engadget.com/mobile/smartphones/samsung-galaxy-s26-hands-on-launch-date-price-180005654.html?src=rss",
+    "title": "Samsung Galaxy S26 hands-on: A lot more of the same for a little more money",
+    "source": "Engadget",
+    "score": 5
+  },
+  {
+    "id": "https://techcrunch.com/2026/02/25/gemini-can-now-automate-some-multi-step-tasks-on-android/",
+    "title": "Gemini can now automate some multi-step tasks on Android",
+    "source": "TechCrunch",
+    "score": 5
+  },
+  {
+    "id": "https://www.theverge.com/tech/884210/google-gemini-samsung-s26-pixel-10-uber",
+    "title": "Gemini is getting its first agentic capabilities",
+    "source": "TheVerge",
+    "score": 5
+  },
+  {
+    "id": "https://www.theverge.com/tech/884239/samsung-galaxy-s26-plus-price-specs-gemini",
+    "title": "The Galaxy S26 and S26 Plus are more of the same for more money",
+    "source": "TheVerge",
+    "score": 5
+  },
+  {
+    "id": "https://www.theverge.com/tech/884337/samsung-galaxy-s26-ultra-privacy-display-price",
+    "title": "I’m super impressed with the Galaxy S26 Ultra’s new Privacy Display",
+    "source": "TheVerge",
+    "score": 5
+  },
+  {
+    "id": "https://www.theverge.com/tech/884434/samsung-galaxy-buds-4-pro-unpacked-2026-announcement",
+    "title": "Samsung’s still chasing the AirPods with its new Galaxy Buds 4 and Buds 4 Pro",
+    "source": "TheVerge",
+    "score": 5
+  },
+  {
+    "id": "https://www.engadget.com/audio/headphones/samsungs-redesigned-galaxy-buds-4-lineup-has-retooled-sound-improved-anc-and-new-features-180000718.html?src=rss",
+    "title": "Samsung's redesigned Galaxy Buds 4 lineup has retooled sound, improved ANC and new features",
+    "source": "Engadget",
+    "score": 5
+  },
+  {
+    "id": "https://www.engadget.com/mobile/smartphones/samsungs-galaxy-s26-ultra-offers-a-subtle-set-of-hardware-improvements-180000725.html?src=rss",
+    "title": "Samsung's Galaxy S26 Ultra offers a subtle set of hardware improvements",
+    "source": "Engadget",
+    "score": 5
+  },
+  {
+    "id": "https://www.engadget.com/gaming/playstation/everything-announced-at-samsung-unpacked-galaxy-s26-lineup-and-more-180000129.html?src=rss",
+    "title": "Everything announced at Samsung Unpacked: Galaxy S26 lineup and more",
+    "source": "Engadget",
+    "score": 5
+  },
+  {
+    "id": "https://www.engadget.com/mobile/smartphones/googles-circle-to-search-can-now-identify-multiple-objects-in-an-image-180000385.html?src=rss",
+    "title": "Google's Circle to Search can now identify multiple objects in an image",
+    "source": "Engadget",
+    "score": 5
+  },
+  {
+    "id": "https://www.engadget.com/mobile/smartphones/samsung-galaxy-s26-ultra-hands-on-meaningful-tweaks-plus-a-slick-new-privacy-display-180000057.html?src=rss",
+    "title": "Samsung Galaxy S26 Ultra hands-on: Meaningful tweaks plus a slick new Privacy Display",
+    "source": "Engadget",
+    "score": 5
+  },
+  {
+    "id": "https://www.engadget.com/mobile/smartphones/samsungs-s26-and-s26-offer-familiar-designs-snapdragon-8-gen-5-chips-and-new-software-features-180000224.html?src=rss",
+    "title": "Samsung's S26 and S26+ offer familiar designs, Snapdragon 8 Gen 5 chips and new software features",
+    "source": "Engadget",
+    "score": 5
+  },
+  {
+    "id": "http://www.techmeme.com/260225/p29#a260225p29",
+    "title": "A livestream of Samsung Galaxy Unpacked February 2026 (Samsung on YouTube)",
+    "source": "TechMeme",
+    "score": 5
+  },
+  {
+    "id": "https://thehackernews.com/2026/02/google-disrupts-unc2814-gridtide.html",
+    "title": "Google Disrupts UNC2814 GRIDTIDE Campaign After 53 Breaches Across 42 Countries",
+    "source": "TheHackerNews",
+    "score": 5
+  },
+  {
+    "id": "https://techcrunch.com/2026/02/25/openai-coo-says-ads-will-be-an-iterative-process/",
+    "title": "OpenAI COO says ads will be ‘an iterative process’",
+    "source": "TechCrunch",
+    "score": 5
+  },
+  {
+    "id": "https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/",
+    "title": "Windows 11 Notepad to support markdown",
+    "source": "Lobsters",
+    "score": 5
+  },
+  {
+    "id": "https://www.theverge.com/tech/881355/live-blog-samsung-galaxy-unpacked-2026",
+    "title": "Live: Samsung unveils new Galaxy phones",
+    "source": "TheVerge",
+    "score": 5
+  },
+  {
+    "id": "https://www.theverge.com/tech/883932/samsung-unpacked-2026-live-updates-galaxy-s26-announcement",
+    "title": "Samsung Unpacked 2026: live updates from the Galaxy S26 announcement event",
+    "source": "TheVerge",
+    "score": 5
+  },
+  {
+    "id": "https://thehackernews.com/2026/02/claude-code-flaws-allow-remote-code.html",
+    "title": "Claude Code Flaws Allow Remote Code Execution and API Key Exfiltration",
+    "source": "TheHackerNews",
+    "score": 5
+  },
+  {
+    "id": "https://techcrunch.com/2026/02/25/openclaw-creators-advice-to-ai-builders-is-to-be-more-playful-and-allow-yourself-time-to-improve/",
+    "title": "OpenClaw creator’s advice to AI builders is to be more playful and allow yourself time to improve",
+    "source": "TechCrunch",
+    "score": 5
+  },
+  {
+    "id": "http://www.techmeme.com/260225/p28#a260225p28",
+    "title": "Kalshi says it has suspended an editor for MrBeast and a former GOP California gubernatorial candidate for insider trading, its first public enforcement action (Bobby Allyn/NPR)",
+    "source": "TechMeme",
+    "score": 5
+  },
+  {
+    "id": "https://www.darkreading.com/cyberattacks-data-breaches/malicious-nextjs-repos-developers-fake-job-interviews",
+    "title": "Malicious Next.js Repos Target Developers Via Fake Job Interviews",
+    "source": "DarkReading",
+    "score": 5
+  },
+  {
+    "id": "http://www.techmeme.com/260225/p27#a260225p27",
+    "title": "Court records: the FBI subpoenaed X for details about Grok prompts a man allegedly used to create 200+ sexual deepfakes of a woman he knew in real life (Jason Koebler/404 Media)",
+    "source": "TechMeme",
+    "score": 5
+  },
+  {
+    "id": "https://inc42.com/buzz/yes-bank-bookmyforex-cards-see-unauthorised-transactions/",
+    "title": "[Update] Data Breach On YES Bank-BookMyForex Cards Led To ₹7.63 Cr Loss",
+    "source": "Inc42",
+    "score": 5
+  },
+  {
+    "id": "https://www.theverge.com/entertainment/884399/spotify-mix-smart-reorder-feature",
+    "title": "Spotify&#8217;s Smart Reorder treats your playlists like a DJ set",
+    "source": "TheVerge",
+    "score": 5
+  },
+  {
+    "id": "https://inc42.com/buzz/mygate-trims-fy25-loss-by-61-to-%e2%82%b915-4-cr/",
+    "title": "MyGate Trims FY25 Loss By 61% To ₹15.4 Cr",
+    "source": "Inc42",
+    "score": 5
+  },
+  {
+    "id": "https://techcrunch.com/2026/02/25/have-hard-won-scaling-lessons-to-share-take-the-stage-at-techcrunch-founder-summit/",
+    "title": "Have hard-won scaling lessons to share? Take the stage at TechCrunch Founder Summit 2026 ",
+    "source": "TechCrunch",
+    "score": 5
+  },
+  {
+    "id": "https://techcrunch.com/2026/02/25/about-12-of-u-s-teens-turn-to-ai-for-emotional-support-or-advice/",
+    "title": "About 12% of US teens turn to AI for emotional support or advice",
+    "source": "TechCrunch",
+    "score": 5
+  },
+  {
+    "id": "http://www.techmeme.com/260225/p26#a260225p26",
+    "title": "Israel-based Gambit Security, which offers an AI-native cyber resilience platform that autonomously maps infrastructure, raised $61M across seed and Series A (Globes)",
+    "source": "TechMeme",
+    "score": 5
+  },
+  {
+    "id": "https://www.theverge.com/gadgets/883696/fanttik-fold-v10-apex-foldable-car-vacuum-astro-bot-ps5-deal-sale",
+    "title": "Fanttik’s foldable V10 Apex vacuum is on sale for the lowest price we’ve seen",
+    "source": "TheVerge",
+    "score": 5
+  },
+  {
+    "id": "https://techcrunch.com/2026/02/25/americans-now-listen-to-podcasts-more-often-than-talk-radio-study-shows/",
+    "title": "Americans now listen to podcasts more often than talk radio, study shows",
+    "source": "TechCrunch",
+    "score": 5
+  },
+  {
+    "id": "https://www.theverge.com/tech/884372/amazon-agi-lab-leader-david-luan-departure",
+    "title": "Amazon&#8217;s AGI lab leader is leaving",
+    "source": "TheVerge",
+    "score": 5
+  },
+  {
+    "id": "https://thehackernews.com/2026/02/slh-offers-5001000-per-call-to-recruit.html",
+    "title": "SLH Offers $500–$1,000 Per Call to Recruit Women for IT Help Desk Vishing Attacks",
+    "source": "TheHackerNews",
+    "score": 5
+  },
+  {
+    "id": "https://techcrunch.com/2026/02/25/3-days-left-save-up-to-680-on-your-techcrunch-disrupt-2026-ticket/",
+    "title": "3 days left: Save up to $680 on your TechCrunch Disrupt 2026 ticket",
+    "source": "TechCrunch",
+    "score": 5
+  },
+  {
+    "id": "https://techcrunch.com/2026/02/25/us-tells-diplomats-to-lobby-against-foreign-data-sovereignty-laws/",
+    "title": "US tells diplomats to lobby against foreign data sovereignty laws",
+    "source": "TechCrunch",
+    "score": 5
+  },
+  {
+    "id": "https://thehackernews.com/2026/02/top-5-ways-broken-triage-increases.html",
+    "title": "Top 5 Ways Broken Triage Increases Business Risk Instead of Reducing It",
+    "source": "TheHackerNews",
+    "score": 5
+  },
+  {
+    "id": "https://yourstory.com/2026/02/oyo-rooms-parent-appoints-former-sebi-chairman-ajay-tyagi-board-ahead-ipo",
+    "title": "Oyo Rooms parent appoints former SEBI chairman Ajay Tyagi to board ahead of IPO\r\n",
+    "source": "YourStory",
+    "score": 5
+  },
+  {
+    "id": "https://saewitz.com/tests-are-the-new-moat",
+    "title": "Tests Are The New Moat",
+    "source": "Lobsters",
+    "score": 5
+  },
+  {
+    "id": "https://app.teamout.com/ai",
+    "title": "Launch HN: TeamOut (YC W22) – AI agent for planning company retreats",
+    "source": "YCombinatorLaunches",
+    "score": 5
+  },
+  {
+    "id": "https://techcrunch.com/2026/02/25/harbinger-acquires-autonomous-driving-company-phantom-ai/",
+    "title": "Harbinger acquires autonomous driving company Phantom AI",
+    "source": "TechCrunch",
+    "score": 5
+  },
+  {
+    "id": "https://techcrunch.com/2026/02/25/jiras-latest-update-allows-ai-agents-and-humans-to-work-side-by-side/",
+    "title": "Jira’s latest update allows AI agents and humans to work side by side",
+    "source": "TechCrunch",
+    "score": 5
+  },
+  {
+    "id": "https://www.darkreading.com/threat-intelligence/why-call-this-number-toad-emails-beat-gateways",
+    "title": "Why 'Call This Number' TOAD Emails Beat Gateways",
+    "source": "DarkReading",
+    "score": 5
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=z8Pz4bJV3Tk",
+    "title": "Language-Oriented Programming with Racket (2019)",
+    "source": "Lobsters",
+    "score": 5
+  },
+  {
+    "id": "https://towardsdatascience.com/aliasing-in-audio-easily-explained-from-wagon-wheels-to-waveforms/",
+    "title": "Aliasing in Audio, Easily Explained: From Wagon Wheels to Waveforms",
+    "source": "TowardsDataScience",
+    "score": 5
+  },
+  {
+    "id": "https://inc42.com/buzz/supplement-startup-zeroharm-sciences-nets-%e2%82%b965-cr-to-expand-overseas/",
+    "title": "Supplement Startup ZeroHarm Sciences Nets ₹65 Cr To Expand Overseas",
+    "source": "Inc42",
+    "score": 5
+  },
+  {
+    "id": "https://yourstory.com/2026/02/decision-fatigue-zuckerberg-uniform",
+    "title": "Decision fatigue: Why Zuckerberg wears the same shirt",
+    "source": "YourStory",
+    "score": 5
+  },
+  {
+    "id": "https://www.technologyreview.com/2026/02/25/1133653/the-download-introducing-the-crime-issue/",
+    "title": "The Download: introducing the Crime issue",
+    "source": "MITTechReview",
+    "score": 5
+  },
+  {
+    "id": "https://blog.incrementalforgetting.tech/p/your-system-is-fine-your-users-arent",
+    "title": "Your system is fine. Your users aren't",
+    "source": "Lobsters",
+    "score": 5
+  },
+  {
+    "id": "https://yourstory.com/2026/02/wootzwork-raises-66-million-in-series-a-led-by-z47",
+    "title": "Wootzwork raises $6.6M in Series A led by Z47\r\n\r\n",
+    "source": "YourStory",
+    "score": 5
+  },
+  {
+    "id": "https://thehackernews.com/2026/02/malicious-nuget-packages-stole-aspnet.html",
+    "title": "Malicious NuGet Packages Stole ASP.NET Data; npm Package Dropped Malware",
+    "source": "TheHackerNews",
+    "score": 5
+  },
+  {
+    "id": "https://inc42.com/buzz/billdesk-to-acquire-worldline-indias-payment-businesses/",
+    "title": "BillDesk To Acquire Worldline India’s Payment Businesses",
+    "source": "Inc42",
+    "score": 5
+  },
+  {
+    "id": "https://yourstory.com/2026/02/startup-news-and-updates-daily-roundup-february-25-2026",
+    "title": "Startup news and updates: Daily roundup (February 25, 2026)",
+    "source": "YourStory",
+    "score": 5
+  },
+  {
+    "id": "https://yourstory.com/2026/02/startup-showing-voice-first-ai-scale-clinical-care-root-cause-analysis",
+    "title": "How this startup is showing that voice-first AI can scale in clinical care for root cause analysis\r\n\r\n",
+    "source": "YourStory",
+    "score": 5
+  },
+  {
+    "id": "https://www.schneier.com/blog/archives/2026/02/poisoning-ai-training-data.html",
+    "title": "Poisoning AI Training Data",
+    "source": "SchneierOnSecurity",
+    "score": 5
+  },
+  {
+    "id": "https://towardsdatascience.com/how-to-define-the-modeling-scope-of-an-internal-credit-risk-model/",
+    "title": "How to Define the Modeling Scope of an Internal Credit Risk Model",
+    "source": "TowardsDataScience",
+    "score": 5
+  },
+  {
+    "id": "https://www.darkreading.com/ics-ot-security/richter-scale-model-measures-cyber-incidents",
+    "title": "'Richter Scale' Model Measures Magnitude of OT Cyber Incidents",
+    "source": "DarkReading",
+    "score": 5
+  },
+  {
+    "id": "https://inc42.com/buzz/wootzwork-nets-6-6-mn-to-scale-global-oem-manufacturing/",
+    "title": "Wootzwork Nets $6.6 Mn To Scale Global OEM Manufacturing",
+    "source": "Inc42",
+    "score": 5
+  },
+  {
+    "id": "https://inc42.com/buzz/karnataka-cid-searches-jars-premises-for-potential-violations/",
+    "title": "Karnataka CID Searches Jar’s Premises For Potential Violations",
+    "source": "Inc42",
+    "score": 5
+  },
+  {
+    "id": "https://yourstory.com/2026/02/zeroharm-sciences-raises-rs-65-cr-led-by-kotak-life-sciences-fund",
+    "title": "ZeroHarm Sciences raises Rs 65 Cr led by Kotak Life Sciences Fund",
+    "source": "YourStory",
+    "score": 5
+  },
+  {
+    "id": "https://www.technologyreview.com/2026/02/25/1132829/listen-earths-rumbling-secret-soundtrack/",
+    "title": "Listen to Earth’s rumbling, secret soundtrack",
+    "source": "MITTechReview",
+    "score": 5
+  },
+  {
+    "id": "https://www.technologyreview.com/2026/02/25/1132836/3-things-juliet-beauchamp/",
+    "title": "3 things Juliet Beauchamp is into right now",
+    "source": "MITTechReview",
+    "score": 5
+  },
+  {
+    "id": "https://www.technologyreview.com/2026/02/25/1132840/editors-letter-march-2026/",
+    "title": "Now is a good time for doing crime",
+    "source": "MITTechReview",
+    "score": 5
+  },
+  {
+    "id": "https://thehackernews.com/2026/02/manual-processes-are-putting-national.html",
+    "title": "Manual Processes Are Putting National Security at Risk",
+    "source": "TheHackerNews",
+    "score": 5
+  }
+]
